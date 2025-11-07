@@ -1,0 +1,258 @@
+
+
+body {
+  height: calc(100vh + 100px);
+  margin: 0; /* Entfernt den Standardabstand */
+  top: 10vh;
+  position: relative; /* ermöglicht individuelle Pos. der Kinder */
+  overflow-x: hidden; 
+  overflow-y: auto;
+}
+
+
+.landing {
+  position: relative;
+  width: 100vw;  
+  height: 100vh;     
+}
+    
+
+#bild_passiv,
+#bild_hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; 
+}
+
+/*#bild_hover {
+  opacity: 0;
+  transition: opacity 0.3s;
+  z-index: 1;
+}
+
+#bild_passiv {
+  z-index: 2;
+}
+
+/* Show #bild_hover when hovering #dot 
+#bild_passiv:hover #dot,
+#bild_passiv:focus #dot {
+  cursor: pointer;
+  } 
+*/
+
+.cls-1 {
+  fill: #b57400;
+}
+.cls-2 {
+  fill: #d38d00;
+}
+.cls-3 {
+  fill: #ff5ac4;
+}
+.cls-4 {
+  font-family: Inter-Bold, Inter;
+  font-size: 100px;
+  font-variation-settings: 'opsz' 14, 'wght' 700;
+  font-weight: 700;
+  letter-spacing: .06em;
+}
+.cls-5 {
+  fill: #5b0032;
+}
+.cls-6 {
+  fill: #7f5304;
+}
+.cls-7 {
+  fill: #684800;
+}
+.cls-8 {
+  fill: #77003f;
+}
+.cls-9 {
+  fill: #61595b;
+}
+.cls-10 {
+  fill: #ddd;
+}
+.cls-11 {
+  fill: #608700;
+}
+.cls-12 {
+  fill: #a5cc00;
+}
+.cls-13 {
+  fill: #cac8cb;
+}
+.cls-14 {
+  fill: #fff;
+}
+.cls-15 {
+  fill: #546b00;
+}
+.cls-16 {
+  fill: #42383a;
+}
+.cls-17 {
+  fill: #ce005e;
+}
+.cls-18 {
+  fill: #3e5b00;
+}
+.cls-19 {
+  fill: #83ad00;
+}
+.cls-20 {
+  fill: #936200;
+}
+.cls-21 {
+  fill: #493e00;
+}
+.cls-22 {
+  fill: #a2a0a5;
+}
+.cls-23 {
+  fill: #e517a1;
+}
+.cls-24 {
+  fill: #729b00;
+}
+.cls-25 {
+  font-family: Inter-Regular, Inter;
+  font-size: 500px;
+  font-variation-settings: 'opsz' 14, 'wght' 400;
+}
+.cls-26 {
+  fill: #7e7b7d;
+}
+.cls-27 {
+  fill: #a00049;
+}
+               
+          
+
+/* Bild hover */
+
+/*#bildhover {
+    opacity: 0;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center; /* Zentriert horizontal 
+    align-items: center; /* Zentriert vertikal 
+    position: relative; /* Relativ (vertikal), um an der Position von .bild_passiv (in .bild_passiv) zu arbeiten 
+    width: 100vw; /* Volle Breite des Viewports 
+    height: 100vh; /* Volle Höhe des Viewports 
+    overflow-y: auto; /* Aktiviert vertikales Scrollen 
+    overflow-x: hidden; /* Deaktiviert horizontales Scrollen 
+  }
+
+  .bild_hover {
+    margin-top: 80vh; /* Verschiebt das Element 20px nach oben 
+  }
+  .cls-28 {
+    fill: #2b2b2b;
+  } 
+  .cls-29 {
+    fill: #444;
+  } 
+  .cls-30 {
+    font-family: Inter-Bold, Inter;
+    font-size: 100px;
+    font-variation-settings: 'opsz' 14, 'wght' 700;
+    font-weight: 700;
+    letter-spacing: .06em;
+  } 
+  .cls-30, .cls-31 {
+    fill: #fff;
+  } 
+  .cls-32 {
+    fill: #3c3c3c;
+  } 
+  .cls-33 {
+    fill: #727272;
+  } 
+  .cls-34 {
+    fill: #aaa;
+  } 
+  .cls-35 {
+    fill: #b9b9ba;
+  } 
+  .cls-36 {
+    fill: #3e3e3e;
+  } 
+  .cls-37 {
+    fill: #8b8b8c;
+  } 
+  .cls-38 {
+    fill: #9d9d9d;
+  } 
+  .cls-39 {
+    fill: #757575;
+  } 
+  .cls-40 {
+    fill: #a0a0a0;
+  } 
+  .cls-41 {
+    fill: #5d5d5d;
+  } 
+  .cls-42 {
+    fill: #636363;
+  } 
+  .cls-43 {
+    fill: #ddd;
+  } 
+  .cls-44 {
+    fill: #848484;
+  } 
+  .cls-45 {
+    fill: #7d7d7d;
+  } 
+  .cls-31 {
+    font-family: Inter-Regular, Inter;
+    font-size: 500px;
+    font-variation-settings: 'opsz' 14, 'wght' 400;
+  } 
+  .cls-46 {
+    fill: #565656;
+  } 
+  .cls-47 {
+    fill: silver;
+  } 
+  .cls-48 {
+    fill: #2e2e2e;
+  } 
+  .cls-49 {
+    fill: #282828;
+  } 
+  .cls-50 {
+    fill: #a2a2a2;
+  } 
+  .cls-51 {
+    fill: #333;
+  } 
+  .cls-52 {
+    fill: #cacaca;
+  } 
+  .cls-53 {
+    fill: #4c4c4c;
+  } 
+  .cls-54 {
+    fill: #000000;
+  }
+*/
+/* Media queries for smaller screens */
+@media (max-width: 600px) {
+  svg {
+    top: 5vw;
+    min-height: 40vh;
+  }
+  .cls-4 {
+    font-size: clamp(1.5rem, 12vw, 3rem);
+  }
+  .cls-25 {
+    font-size: clamp(3rem, 30vw, 10rem);
+  }
+} 

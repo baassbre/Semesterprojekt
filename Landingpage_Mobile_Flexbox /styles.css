@@ -1,0 +1,100 @@
+/* Reset / base */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial}
+
+/* Page layout */
+.landing{
+ position: relative;
+  width: 100vw;  
+  height: 100vh;   
+}
+
+/* Grid wrapper keeps the tiles at the top and provides space below */
+.grid-wrapper{
+  position:relative;
+  width:100%;
+  max-width:420px; 
+  /*margin:0 auto; */
+  /* keep approx same proportions as original SVG (320 x 213) */
+  aspect-ratio: 320 / 213;
+  overflow:hidden;
+}
+
+/* 6x4 color grid that fills the wrapper */
+.color-grid{
+  display:grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: 1fr;
+  width:100%;
+  height:100%;
+}
+
+/* tiles */
+.tile{ width:100%; height:100%; }
+
+/* row 1 */
+.t1 { background:#a5cc00 } /* cls-12 */
+.t2 { background:#83ad00 } /* cls-18 */
+.t3 { background:#729b00 } /* cls-23 */
+.t4 { background:#608700 } /* cls-11 */
+.t5 { background:#546b00 } /* cls-14 */
+.t6 { background:#3e5b00 } /* cls-17 */
+/* row 2 */
+.t7  { background:#d38d00 } /* cls-3 */
+.t8  { background:#b57400 } /* cls-2 */
+.t9  { background:#936200 } /* cls-19 */
+.t10 { background:#7f5304 } /* cls-6 */
+.t11 { background:#684800 } /* cls-7 */
+.t12 { background:#493e00 } /* cls-20 */
+/* row 3 */
+.t13 { background:#ff5ac4 } /* cls-4 */
+.t14 { background:#e517a1 } /* cls-22 */
+.t15 { background:#ce005e } /* cls-16 */
+.t16 { background:#a00049 } /* cls-25 */
+.t17 { background:#77003f } /* cls-8 */
+.t18 { background:#5b0032 } /* cls-5 */
+/* row 4 */
+.t19 { background:#ddd    } /* cls-10 */
+.t20 { background:#cac8cb } /* cls-13 */
+.t21 { background:#a2a0a5 } /* cls-21 */
+.t22 { background:#7e7b7d } /* cls-24 */
+.t23 { background:#61595b } /* cls-9 */
+.t24 { background:#42383a } /* cls-15 */
+
+/* Large overlapping title */
+.hero{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform: translate(-50%, -52%);
+  margin:0;
+  color:#000;
+  font-weight:700;
+  line-height:1.5;
+  /* scale responsively to viewport / wrapper size 
+  font-size: clamp(36px, 12vw, 110px);*/
+  letter-spacing:0.01em;
+  /*white-space:nowrap;
+  pointer-events:none;*/
+  z-index:2;
+  /* NEW: Scale relative to wrapper, not viewport */
+  font-size: 15vw;
+
+  /* Ensure always at least 3% breathing room to l/r border*/
+  max-width: 94%;
+ /*  overflow: hidden;
+  text-overflow: ellipsis;*/
+}
+
+/* blank spacer below the artwork to match the screenshot 
+.spacer{
+  flex:1 1 auto;
+  min-height:40vh;
+  background:white;
+}
+*/
+
+/* small screens: keep proportions tight */
+@media (min-width:320px){
+  .grid-wrapper{ max-width:420px }
+}
